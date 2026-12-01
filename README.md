@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Deepen 👋
+# Deepen's Profile 👋
 
 ### IT Student &nbsp;•&nbsp; Aspiring Developer &nbsp;•&nbsp; Curious Learner
 
